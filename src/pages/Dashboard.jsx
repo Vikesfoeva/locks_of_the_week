@@ -504,13 +504,24 @@ export default function Dashboard() {
             <h3 className="text-lg font-medium text-gray-900 mb-3">Score Update Schedule</h3>
             <div className="space-y-3 text-sm text-gray-600">
               <div>
-                <span className="font-semibold text-gray-800">Weekdays (Monday-Friday):</span>
-                <p className="ml-3 mt-1">3 updates daily at 9:00 PM, 11:00 PM, and 2:00 AM (next day)</p>
+                <span className="font-semibold text-gray-800">Weekends (Saturday-Sunday):</span>
+                <p className="ml-3 mt-1">Every 5 minutes from 12:00 PM to 2:00 AM (next day)</p>
               </div>
               <div>
-                <span className="font-semibold text-gray-800">Weekends (Saturday-Sunday):</span>
-                <p className="ml-3 mt-1">Hourly updates from 1:00 PM to 2:00 AM (next day) - 14 updates total</p>
+                <span className="font-semibold text-gray-800">Weeknights (Monday-Friday):</span>
+                <p className="ml-3 mt-1">Every 5 minutes from 8:00 PM to 1:00 AM (next day)</p>
               </div>
+              <div>
+                <span className="font-semibold text-gray-800">Weekday Afternoons (Monday-Friday):</span>
+                <p className="ml-3 mt-1">Every 15 minutes from 12:00 PM to 8:00 PM</p>
+              </div>
+              <div>
+                <span className="font-semibold text-gray-800">Overnight:</span>
+                <p className="ml-3 mt-1">Final check-ins at 2:00 AM, 3:00 AM, and 4:00 AM daily</p>
+              </div>
+              <p className="text-xs text-gray-500">
+                Scores refresh for games in progress; picks are graded when a game goes final.
+              </p>
               <div className="bg-blue-50 border border-blue-200 rounded-lg p-3 mt-3">
                 <div className="flex items-center">
                   <svg className="w-4 h-4 text-blue-500 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -523,13 +534,19 @@ export default function Dashboard() {
               </div>
             </div>
           </div>
-          <div className="text-xs text-gray-500 ml-4 flex-shrink-0 text-center">
+          <div className="hidden sm:block text-xs text-gray-500 ml-4 flex-shrink-0 text-center">
             <svg className="w-5 h-5 mx-auto mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
-            <div className="space-y-1">
-              <span className="block font-medium">3x Weekdays</span>
-              <span className="block font-medium">14x Weekends</span>
+            <div className="space-y-2">
+              <div>
+                <span className="block font-medium">Every 5 min</span>
+                <span className="block">game windows</span>
+              </div>
+              <div>
+                <span className="block font-medium">Every 15 min</span>
+                <span className="block">weekday afternoons</span>
+              </div>
             </div>
           </div>
         </div>
